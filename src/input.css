@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme{
+    --breakpoint-hauteurimage:592px;
+    --breakpoint-hauteurimage2:100px;
+    --breakpoint-hauteurimages3:1970px;
+    --breakpoint-hauteurimage4:1160px;
+    --breakpoint-hauteurimage5:1140px;
+    --breakpoint-header:993px;
+    --breakpoint-caroussel1:556px;
+    --breakpoint-caroussel2:467px;
+    --breakpoint-caroussel3:344px;
+     --breakpoint-head:993px; 
+     --breakpoint-mobile:764px;
+     --breakpoint-space:513px;
+     --breakpoint-iframe:1130px;
+     --breakpoint-iframe2:840px;
+     --breakpoint-iframe3:528px;
+     --breakpoint-iframe4:425px;
+     --breakpoint-iframe5:390px;
+     --breakpoint-laptop:1346px;  
+     --breakpoint-mobile2:655px;
+     --breakpoint-mobile3:771px;
+     --breakpoint-tablette:1520px;
+     --breakpoint-tablette2:2000px;
+     --breakpoint-imageAnim:841px;
+     --breakpoint-cardApropos:897px;
+     --breakpoint-cardApropos2:794px;
+    --breakpoint-cardApropos3:740px;
+}

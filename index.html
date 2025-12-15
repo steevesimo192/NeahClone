@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- <meta name="viewport" content="width=device-width, user-scalable=no"> -->
+    <link rel="stylesheet" href="./src/output.css"> 
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+    <script src="https://unpkg.com/jquery.counterup@2.1.0/jquery.counterup.js"></script>
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script> -->
+    
+    <title>Document</title>
+    <style>
+        .dropdown:hover .dropdown-menu {
+          display: block;
+        }
+    
+        .submenu:hover .submenu-panel {
+          display: flex;
+          
+        }
+      </style>
+</head>
+<body class="bg-[#ecf0f1]" onload="myFunction()">
+
+    <!-- start load -->
+     <div id="loader"></div>
+     <section style="display:none;" id="myDiv">
+    
+ 
+
+    
+     <!-- end load -->
+    <header class="relative h-[30vh]">    
+             <!-- mon carrousel -->
+
+    <div id="default-carousel" class="relative  w-full bg-gray-400/50 h-auto z-30 " data-carousel="slide"  data-carousel-interval="15000">
+        <!-- Carousel wrapper -->
+        <div class="relative h-[50vh] overflow-hidden   max-xl:h-150 max-lg:h-120 max-md:h-100 max-sm:h-100 max-hauteurimage:hauteurimage2:h-96 max-2xl:h-160 ">
+            <!-- debuts de mes items -->
+            <!-- Item 1 -->
+            <div class="hidden duration-900 ease-in-out" data-carousel-item>
+                <img src="./assets/images/home_4.jpeg" class="absolute block w-full  max-hauteurimage:hauteurimage2:h-[70vh]  brightness-80 -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                <div class="absolute top-[11rem] left-[5rem] z-40 max-header:left-[2rem]  max-caroussel1:top-[7rem]">
+                    <h2 class="text-white font-semibold text-[2.5rem] max-header:text-[1.5rem]">Bienvenue chez Nexah</h2><br>
+                    <p class="text-white  text-[1rem] max-header:text-[0.8rem]">Spécialisés dans le numérique et le divertissement, <br>
+                        nous proposons des solutions sur mesure pour répondre aux besoins du marché africain.
+                    </p>
+                </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="hidden duration-900 ease-in-out" data-carousel-item>
+                <img src="./assets/images/home_3.png" class="absolute  block w-full brightness-80   -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                <div class="absolute top-[11rem] max-header:bottom-[8rem] max-caroussel1:top-[7rem] left-[5rem] max-header:left-[2rem] z-40">
+                    <p class="text-white font-semibold text-[2rem] max-header:text-[1.5rem]">Découvrez nos solutions B2B</p><br>
+                    <p href="#" class="text-white  text-[1rem] max-header:text-[0.8rem]">Découvrez nos différentes solutions Business to Business.</p><br><br class="max-header:hidden">
+                    <div class=" relative group  rounded-full bg-gradient-to-bl from-gray-500 via-cyan-700 to-blue-500 h-12 w-[13vw] flex justify-center items-center  cursor-pointer max-caroussel1:w-[23vw] max-header:w-[18vw] ">
+                        <span class="absolute h-0 w-0 rounded-full bg-blue-500 transition-all  duration-500 group-hover:h-12 group-hover:w-[13vw] group-hover:max-caroussel1:w-[23vw] group-hover:max-header:w-[18vw]  z-10"></span>
+                        <a href="#" class="text-white text-[0.9rem] font-semibold z-10 max-header:text-[0.8rem] max-caroussel1:text-[0.6rem]">EN SAVOIR PLUS</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="hidden duration-900 ease-in-out" data-carousel-item>
+                <img src="./assets/images/home_2.png" class="absolute block w-full brightness-80  -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                <div class="absolute top-[11rem] left-[5rem] max-header:left-[2rem] max-caroussel1:top-[7rem] z-40">
+                    <p class="text-white font-semibold text-[2rem] max-header:text-[1.5rem]">Découvrez nos solutions B2C</p><br>
+                    <p class="text-white  text-[1rem] max-header:text-[0.8rem]">Découvrez nos différentes solutions Business to customer.</p><br><br class="max-caroussel1:hidden">
+                    <div class=" relative group  rounded-full bg-gradient-to-bl from-gray-500 via-cyan-700 to-blue-500 h-12 w-[13vw] flex justify-center items-center  cursor-pointer max-header:w-[18vw] max-caroussel1:w-[25vw] ">
+                        <span class="absolute h-0 w-0 rounded-full bg-blue-500 transition-all  duration-500 group-hover:h-12 group-hover:w-[13vw] group-hover:max-caroussel1:w-[25vw] group-hover:max-header:w-[18vw]  z-10"></span>
+                        <a href="#" class="text-white text-[0.9rem] font-semibold z-10 max-header:text-[0.8rem] max-caroussel1:text-[0.6rem]">EN SAVOIR PLUS</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 4 -->
+            <div class="hidden duration-900 ease-in-out" data-carousel-item>
+                <img src="./assets/images/home_6.jpeg" class="absolute  block w-full  brightness-80 max-hauteurimage:hauteurimage2:h-[70vh]  -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                <div class="absolute top-[11rem] left-[5rem] max-header:left-[2rem] max-caroussel1:top-[7rem] max-header:top-[9rem] z-40">
+                    <p class="text-white font-semibold text-[2rem] max-header:text-[1.5rem]">Notre idéologie</p><br>
+                    <p class="text-white  text-[1rem] max-header:text-[0.8rem]">Nous travaillons à Nexah avec justesse, franchise et transparence. <br>
+                        Nous sommes responsables de notre travail et faisons ce qui doit être fait tout en corrigeant nos erreurs dans la plus grande simplicité.
+                    </p><br><br class="max-header:hidden"><br class="max-header:hidden">
+                    
+                    <div class=" relative group  rounded-full bg-gradient-to-bl from-gray-500 via-cyan-700 to-blue-500 h-12 w-[13vw] flex justify-center items-center  cursor-pointer max-header:w-[18vw] max-caroussel1:w-[25vw]   ">
+                        <span class="absolute h-0 w-0 rounded-full bg-blue-500 transition-all  duration-500 group-hover:h-12 group-hover:w-[13vw] z-10 group-hover:max-caroussel1:w-[25vw] group-hover:max-header:w-[18vw] "></span>
+                        <a href="#" class="text-white text-[0.9rem] font-semibold z-10 max-header:text-[0.8rem] max-caroussel1:text-[0.6rem] ">EN SAVOIR PLUS</a>
+                    </div>
+                </div>
+            </div>
+            <!-- fin de mes items -->
+           
+        </div>
+        <!-- Slider indicators -->
+        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+            <button type="button" class="w-[30px] h-[3px] border-0 cursor-pointer border-solid" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+            <button type="button" class="w-[30px] h-[3px] border-0 cursor-pointer border-solid" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+            <button type="button" class="w-[30px] h-[3px] border-0 cursor-pointer border-solid" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+            <button type="button" class="w-[30px] h-[3px] border-0 cursor-pointer border-solid" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+           
+        </div>
+       
+    </div>
+
+                <!-- ma navbar desktop d'ou il y'a mon logo... -->
+     <nav class="h-[20vh]  z-50  top-0 left-0  w-full absolute max-header:hidden  " id="navbar">
+        <!-- <div class="w-full max-w-[1200px] mx-auto flex items-center justify-between h-full px-8"> -->
+        
+       <a href="#"><img src="./assets/images/logo-white.png" alt="logo" id="logo" class="absolute top-[1rem] max-hauteurimage4:left-[3rem] left-[4rem] w-[14vw] "></a> 
+      
+
+       
+        <button id="dropdownDefaultButton" data-dropdown-toggle="dropdown"  class="text-white  absolute top-[2.5rem] left-[18rem] 2xl:left-[25rem] max-hauteurimage4:left-[15rem]  bg-transparent hover:text-neutral-500  cursor-pointer  focus:ring-0 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800" type="button">Langue (FR) <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5  h-3.5 ms-3" viewBox="0 0 320 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M137.4 374.6c12.5 12.5 32.8 12.5 45.3 0l128-128c9.2-9.2 11.9-22.9 6.9-34.9s-16.6-19.8-29.6-19.8L32 192c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9l128 128z"/></svg>
+        </button>
+    
+    <!-- Dropdown menu -->
+    <div id="dropdown" class="z-10 hidden bg-white divide-y divide-gray-100 rounded-sm  shadow-sm w-44 dark:bg-gray-700">
+        <ul class="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownDefaultButton" >
+          <li>
+            <a href="#" class="block px-4 py-3 hover:bg-gray-100 dark:hover:bg-gray-600 hover:text-black text-gray-600">ANGLAIS (English)</a>
+          </li>
+          
+        </ul>
+    </div>
+    
+    <div class="flex gap-5 justify-items-center absolute top-[3rem] left-[30rem] max-xl:left-[27rem]   max-hauteurimage4:left-[10rem] max-hauteurimage4:top-[2rem]  max-hauteurimage5:md:flex-wrap 2xl:left-[55rem]">
+        <ul>
+            <li><a href="../index.html" class="text-white hover:text-neutral-500">Acceuil</a></li>
+        </ul>
+
+        
+       <button id="dropdownHoverButton" data-dropdown-toggle="dropdownHover" data-dropdown-trigger="hover" class="text-white bg-transparent hover:text-neutral-500 focus:ring-4 focus:outline-none cursor-pointer   text-[0.9rem] px-5 py-0 text-center inline-flex items-center " type="button">A propos<svg class="w-2.5 h-2.5 ms-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/>
+          </svg>
+        </button>
+      
+            
+            <!-- Dropdown menu -->
+            <div id="dropdownHover" class="z-10 hidden bg-white divide-y divide-gray-100  shadow-sm w-50 dark:bg-gray-700">
+                <ul class="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownHoverButton">
+                  <li>
+                    <a href="./pages/apropos.html" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">A propos de nous</a>
+                  </li>
+                </ul>
+            </div>
+
+              <!-- Menu principal(solution) -->
+      <div class="relative inline-block dropdown">
+        <button  class="flex items-center gap-2 px-0 py-0  cursor-pointer bg-transparent text-white text-[0.9rem] hover:text-neutral-500 ">Solutions
+            <svg class="w-2.5 h-2.5 " xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4" />
+              </svg>
+        </button>
+    
+        <!-- Menu dropdown -->
+        <div class="dropdown-menu  hidden absolute mt-2 bg-white shadow-lg  w-56 p-4 space-y-2 z-20 cursor-pointer">
+          
+          <!-- Item : B2B -->
+          <div class="relative submenu group">
+            <div class="flex justify-between items-center cursor-pointer p-2  hover:bg-gray-100">
+              <span>B2B</span>
+              <span class="toggle-icon group-hover:hidden">+</span>
+              <span class="toggle-icon hidden group-hover:inline">−</span>
+            </div>
+    
+            <!-- Bloc latéral B2B -->
+            <div class="submenu-panel hidden absolute left-full top-0 ml-0 w-48 bg-white shadow-md p-3.5  flex-col space-y-3">
+              <a href="#" class="text-gray-600 text-[0.9rem] hover:text-black">Bulk SMS</a>
+              <a href="#" class="text-gray-600 text-[0.9rem] hover:text-black">Paiement Mobile</a>
+              <a href="#" class="text-gray-600 text-[0.9rem] hover:text-black">Numero court</a>
+              <a href="#" class="text-gray-600 text-[0.9rem] hover:text-black">USSD</a>
+            </div>
+          </div>
+    
+          <!-- Item : B2C -->
+          <div class="relative submenu group">
+            <div class="flex justify-between items-center cursor-pointer p-2  hover:bg-gray-100">
+              <span>B2C</span>
+              <span class="toggle-icon group-hover:hidden">+</span>
+              <span class="toggle-icon hidden group-hover:inline">−</span>
+            </div>
+    
+            <!-- Bloc latéral B2C -->
+            <div class="submenu-panel hidden absolute left-full top-0 ml-0 w-48 bg-white shadow-md p-5  flex-col space-y-3">
+              <a href="#" class="text-gray-600 text-[0.9rem] hover:text-black">Game Factory</a>
+              <a href="#" class="text-gray-600 text-[0.9rem] hover:text-black">Health First</a>
+              <a href="#" class="text-gray-600 text-[0.9rem] hover:text-black">Quick Search</a>
+            </div>
+          </div>
+    
+          <!-- Item : FAQ -->
+          <a href="#" class="block p-2 rounded hover:bg-gray-100 ">FAQ</a>
+        </div>
+      </div>
+        <ul>
+            <li><a href="#" class="text-white hover:text-neutral-500">Partenariat</a></li>
+        </ul>
+        <ul>
+            <li><a href="#" class="text-white hover:text-neutral-500">Carrière</a></li>
+        </ul>
+        <ul>
+            <li><a href="#" class="text-white hover:text-neutral-500">Confidentialité</a></li>
+        </ul>
+        <ul>
+            <li><a href="#" class="text-white hover:text-neutral-500 ">Contact</a></li>
+        </ul>
+    
+    </div>
+    </nav>
+
+            <!-- menu burgeur pour mobile -->
+
+            <nav class="flex items-center justify-end  bg-transparent py-10   top-0 left-0  w-full absolute z-40">
+              <div id="menu-container" class="header:hidden">
+                <div id="menu-wrapper " class="cursor-pointer ">
+                  <div id="hamburger-menu" ><span></span><span></span><span></span></div>
+                </div>
+              
+                <ul class="menu-list">
+                  <li class="toggle accordion-toggle">
+                    <!-- <span class="icon">+</span> -->
+                    <a href="./index.html">Accueil</a>
+                  </li>
+                  <li class="toggle accordion-toggle ">
+                    <span class="icon">+</span>
+                    <a href="./pages/apropos.html">A propos</a>
+                  </li>
+                  <ul class="menu-submenu  accordion-content bg-gray-300/30  ">
+                    <li class="px-6 text-[0.8rem] py-5"><a href="#">A propos de nous </a></li>
+                  </ul>
+              
+                  <li class="toggle accordion-toggle">
+                    <span class="icon">+</span>
+                    <a href="#">Solutions</a>
+                  </li>
+                  <ul class="menu-submenu accordion-content bg-gray-100">
+              
+                      <li class="toggle accordion-toggle">
+                          <span class="icon">+</span>
+                          <a href="#">B2B</a>
+                      </li>
+                      <ul class="menu-submenu accordion-content bg-gray-100 ">
+                          <li class="py-5 px-6 text-[0.8rem] "><a href="#">Bulk SMS</a></li>
+                          <li class="py-5 border-t-1 border-[#dbdcd2] px-6 text-[0.8rem]"><a href="#">Paiement Mobile</a></li>
+                          <li class="py-5 border-t-1 border-[#dbdcd2] px-6 text-[0.8rem]"><a href="#">Numero Court</a></li>
+                          <li class="py-5 border-t-1 border-[#dbdcd2] px-6 text-[0.8rem]"><a href="#">USSD</a></li>
+                      </ul>
+              
+                      <li class="toggle accordion-toggle">
+                          <span class="icon">+</span>
+                          <a href="#">B2C</a>
+                      </li>
+                      <ul class="menu-submenu accordion-content bg-gray-100 ">
+                          <li class="py-5 px-6 text-[0.8rem]  "><a href="#">Game Factory</a></li>
+                          <li class="py-5 px-6 text-[0.8rem] border-t-1 border-[#dbdcd2]"><a href="#">Health First</a></li>
+                          <li class="py-5 px-6 text-[0.8rem] border-t-1 border-[#dbdcd2] "><a href="#">Quick Search</a></li>
+                      </ul>
+                       
+                
+                      <li class="toggle accordion-toggle">
+                          <a href="#">FAQ</a>
+                      </li> 
+                     
+                  </ul>
+              
+                  <li class="toggle accordion-toggle">
+                    <a href="#">Partenariat</a>
+                  </li>
+              
+                  <li class="toggle accordion-toggle">
+                    <a href="#">Carriere</a>
+                  </li>
+              
+                  <li class="toggle accordion-toggle">
+                    <a href="#">Confidentialite</a>
+                  </li>
+              
+                  <li class="toggle accordion-toggle">
+                    <a href="#">Contact</a>
+                  </li>
+                </ul>
+                <!-- bouton dropdown de ma langue sur mobile -->
+                <button id="hs-dropdownDefaultButton" data-dropdown-toggle="hs-dropdown"  class="text-white  absolute max-header:bottom-[4.6rem]  max-header:right-[8rem]   bg-transparent buttondown  cursor-pointer  focus:ring-0 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800" type="button"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"class="h-3.5 w-3.5 ms-3" ><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M9.4 278.6c-12.5-12.5-12.5-32.8 0-45.3l128-128c9.2-9.2 22.9-11.9 34.9-6.9s19.8 16.6 19.8 29.6l0 256c0 12.9-7.8 24.6-19.8 29.6s-25.7 2.2-34.9-6.9l-128-128z" /></svg>
+                FR
+                </button>
+            
+            <!-- Dropdown menu -->
+            <div id="hs-dropdown" class="z-10 hidden bg-white divide-y divide-gray-100 rounded-sm  shadow-sm w-44 dark:bg-gray-700 ">
+                <ul class="py-2 text-sm text-gray-700 dark:text-gray-200 " aria-labelledby="dropdownDefaultButton" >
+                  <li>
+                    <a href="#" class="block px-4 py-3 hover:bg-gray-100 dark:hover:bg-gray-600 hover:text-black text-gray-600">ANGLAIS (English)</a>
+                  </li>
+                </ul>
+            </div>
+                            <!-- mon image en mobile  -->
+            <a href="#"><img src="./assets/images/logo-white.png" alt="logo" class="absolute top-[3rem] max-hauteurimage4:left-[3rem] left-[4rem] w-[14vw] max-header:top-[1rem] "></a> 
+              </div>
+             
+            </nav>
+            <div class="h-[100vh]  relative  z-30   ">
+              <h1 class="absolute w-full font-semibold text-center top-12   py-0 px-0 text-[2rem]">Nous fournissons des services <br> extraordinaires</h1>
+              
+              <!-- disposition des mes 03 cards en dessous de mon carrousel  -->
+               <div class="flex justify-center-safe items-center relative gap-5 top-50 wrapper-card">
+                <!-- card 1 -->
+                  <div id="card1" class="card">
+                    <P class="text-center absolute top-35 font-semibold text-2xl ">Nos services</P>
+                    <p class="text-center absolute top-45 text-black/50 p-3 p-card ">Nous mettons à la disposition des africains des solutions pour entreprises ainsi 
+                      que des solutions pour grand public
+                       de très bonne qualité adaptées à leurs besoins. Nous fournissons des services 
+                       qui apportent une valeur significative en exploitant les potentialités du digital sur mobile.
+                      </p>
+                    <div id="wrapper-svg">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#74C0FC" d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8l0 378.1C394 378 431.1 230.1 432 141.4L256 66.8s0 0 0 0z"/></svg>
+                    </div>
+                  </div>
+                  <!-- card 2 -->
+                  <div id="card2" class="relative bottom-3  card">
+                    <p class="text-center absolute top-35 font-semibold text-2xl ">Une assistance personnalisée</p>
+                    <p class="text-center absolute top-45 text-black/50 p-3 paragraphe-card2 p-card ">Une équipe support à votre disposition pour vous accompagner dans
+                       l’utilisation de la plateforme, la réalisation de vos campagnes ou 
+                       encore dans la résolution de tout problème lié à nos services.
+                    </p>
+                    <div id="wrapper-svg">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#74C0FC" d="M446.5 68c-.4-1.5-.9-3-1.4-4.5-.9-2.5-2-4.8-3.3-7.1-1.4-2.4-3-4.8-4.7-6.9-2.1-2.5-4.4-4.8-6.9-6.8-1.1-.9-2.2-1.7-3.3-2.5-1.3-.9-2.6-1.7-4-2.4-1.8-1-3.6-1.8-5.5-2.5-1.7-.7-3.5-1.3-5.4-1.7-3.8-1-7.9-1.5-12-1.5H48C21.5 32 0 53.5 0 80v352c0 4.1 .5 8.2 1.5 12 2 7.7 5.8 14.6 11 20.3 1 1.1 2.1 2.2 3.3 3.3 5.7 5.2 12.6 9 20.3 11 3.8 1 7.9 1.5 12 1.5h352c26.5 0 48-21.5 48-48V80c-.1-4.1-.6-8.2-1.6-12zM416 432c0 8.8-7.2 16-16 16H224V256H32V80c0-8.8 7.2-16 16-16h176v192h192z"/></svg>
+                    </div>
+                  </div>
+                  <!-- card 3 -->
+                  <div id="card3" class="card">
+                    <p class="text-center absolute top-35 font-semibold text-2xl">Nos valeurs</p>
+                    <p class="text-center absolute top-45 text-black/50  p-3 p-card ">Nos valeurs réelles sont les comportements et
+                       compétences qui sont valorisés par l’ensemble du personnel.
+                        Nos valeurs sont notre reflet, elles nourrissent notre
+                         ambition d’être le leader des services numériques et du digital en Afrique.
+                      </p>
+                    <div id="wrapper-svg">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#74C0FC" d="M367.2 412.5C335.9 434.9 297.5 448 256 448s-79.9-13.1-111.2-35.5l58-58c15.8 8.6 34 13.5 53.3 13.5s37.4-4.9 53.3-13.5l58 58zm90.7 .8c33.8-43.4 54-98 54-157.3s-20.2-113.9-54-157.3c9-12.5 7.9-30.1-3.4-41.3S425.8 45 413.3 54C369.9 20.2 315.3 0 256 0S142.1 20.2 98.7 54c-12.5-9-30.1-7.9-41.3 3.4S45 86.2 54 98.7C20.2 142.1 0 196.7 0 256s20.2 113.9 54 157.3c-9 12.5-7.9 30.1 3.4 41.3S86.2 467 98.7 458c43.4 33.8 98 54 157.3 54s113.9-20.2 157.3-54c12.5 9 30.1 7.9 41.3-3.4s12.4-28.8 3.4-41.3zm-45.5-46.1l-58-58c8.6-15.8 13.5-34 13.5-53.3s-4.9-37.4-13.5-53.3l58-58C434.9 176.1 448 214.5 448 256s-13.1 79.9-35.5 111.2zM367.2 99.5l-58 58c-15.8-8.6-34-13.5-53.3-13.5s-37.4 4.9-53.3 13.5l-58-58C176.1 77.1 214.5 64 256 64s79.9 13.1 111.2 35.5zM157.5 309.3l-58 58C77.1 335.9 64 297.5 64 256s13.1-79.9 35.5-111.2l58 58c-8.6 15.8-13.5 34-13.5 53.3s4.9 37.4 13.5 53.3zM208 256a48 48 0 1 1 96 0 48 48 0 1 1 -96 0z"/></svg>
+                    </div>
+                  </div>
+               </div>
+            </div>
+    </header>
+              <!-- ma section d'ou il y'a mon image qui monte et descend  -->
+  <section class="bg-white w-full min-h-[140vh] top-[98rem]  z-20 relative">
+    <!-- disposition de mon image et de mes listes a puces -->
+     <div class=" head:grid head:grid-cols-2  head:place-items-center relative top-[5rem] max-header:grid  max-header:place-items-center-safe  max-header:grid-cols-1  ">
+        <div class="max-header:hidden">
+          <img src="./assets/images/solution_b2b_bulksms.png" alt="" class="w-[400px] bg-center object-contain relative left-[-3rem] image-animation">
+        </div>
+        
+        <div class=" relative top-[1rem] head:right-[8rem] max-header:right-[0px]">
+          <p class="text-2xl    text-black/90 paragraphe-animation relative max-caroussel1:right-[15px]  max-caroussel1:w-[80vw]">Nos solutions B2B s'adaptent à vos besoins et <br class="max-caroussel1:hidden"> vous permettent de vous rapprocher de vos <br class="max-header:hidden"> clients</p><br><br>
+          <p class="text-black/60 text-[0.97rem]  relative max-caroussel1:right-[15px]  max-caroussel1:w-[80vw]">Faites l'expérience du marketing mobile avec notre solution <span class="font-semibold">Bulk SMS</span></p><br>
+          <ul class="text-[0.90rem] text-black/60 liste-1 relative  flex flex-col  max-caroussel1:right-[20px]">
+            <li class="li-liste-1 li1-animation  w-[40vw]  max-header:w-[50vw]">
+              <span class="block transition-transform duration-[500ms] hover:[transform:scale(0.96,1.08)] ease-out  relative bottom-[1.7rem] left-[2rem]">Communication directe : Touchez votre cible directement sur leurs téléphones portables.
+              </span>
+            </li>
+            <li class="li-liste-1 w-[40vw]  max-header:w-[50vw]  li2-animation"><span class="block transition-transform duration-[500ms] hover:[transform:scale(0.96,1.08)] ease-out  relative bottom-[1.7rem] left-[2rem]">Ciblage géographique : ciblez vos campagnes en fonction de l'âge, du sexe, de la géographie, etc.</li>
+            <li class="li-liste-1   w-[40vw]  max-header:w-[50vw]  li3-animation"><span class="block transition-transform duration-[500ms]  hover:[transform:scale(0.96,1.08)] ease-out relative bottom-[1.7rem] left-[2rem]">SMS enrichis : enrichissez vos campagnes avec des images et des vidéos.</span></li>
+            <li class="li-liste-1   w-[42vw]  max-header:w-[50vw]  li4-animation"><span class="block transition-transform duration-[500ms]  hover:[transform:scale(0.96,1.08)] ease-out relative bottom-[1.7rem] left-[2rem]">Suivi en temps réel : contrôlez les performances de vos campagnes en temps réel.</span></li>
+          </ul>
+          <div class="grid grid-cols-2 relative top-3.5 boutom-animation   ">
+            <div class="  relative group  rounded-full bg-gradient-to-bl from-white via-gray-300/40 to-gray-200 caroussel1:h-12 max-caroussel1:h-8.5 w-[150px] flex justify-center items-center gap-0.5 max-caroussel1:w-[95px] cursor-pointer max-caroussel1:left-[20px]   ">
+              <span class="absolute h-0 w-0 rounded-full bg-white transition-all   duration-500 group-hover:h-12 group-hover:w-[150px] max-caroussel1:group-hover:w-[95px] group-hover:max-caroussel1:h-8.5   z-10"></span>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="w-[1rem] h-[1rem] z-10 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#5dade2"  d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80L0 432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg>
+              <a href="#" class="text-blue-400 text-[0.9rem] font-semibold z-10 max-header:text-[0.8rem] max-caroussel1:text-[0.6rem]">REGARDER</a>
+            </div>
+
+            <div class=" relative group max-header:right-[110px]  max-caroussel1:right-[50px] max-caroussel2:right-[50px] max-caroussel3:right-7  header:right-[100px] rounded-full bg-gradient-to-bl from-gray-500 via-cyan-700 to-blue-500 caroussel1:h-12 w-[160px] max-caroussel1:h-8.5 flex justify-center items-center max-caroussel1:w-[100px]  cursor-pointer ">
+              <span class="absolute h-0 w-0 rounded-full bg-blue-500 transition-all  duration-500 caroussel1:group-hover:h-12 group-hover:w-[160px] max-caroussel1:group-hover:w-[100px] group-hover:max-caroussel1:h-8.5  z-10"></span>
+              <a href="#" class="text-white text-[0.9rem] font-semibold z-10 max-header:text-[0.8rem] max-caroussel1:text-[0.6rem]">EN SAVOIR PLUS</a>
+            </div>
+          </div>
+        </div>
+          <!-- disposition de mon image sur mobile -->
+        <div class="head:hidden relative top-[4.6rem]">
+          <img src="./assets/images/solution_b2b_bulksms.png" alt="" class="w-[400px] max-header:w-[600px] bg-center object-contain relative left-[-3rem] image-animation">
+        </div>
+     </div>
+  </section>
+    <!-- disposition de mon image et de mon compteur  -->
+  <section class="h-[130vh]   max-header:h-[1000px]  bg-white relative   top-[85rem] max-header:py-[35rem]  z-10 ">
+    <div class=" w-[100%] relative">
+        <div class="bg-gray-300/40 z-30 header:h-[150vh] w-[60vw] top-0 left-0 absolute max-header:h-[1000px]  ">
+          <h1 class="text-[2.15rem] grid grid-cols-1  place-items-center justify-center relative  header:top-[20rem] max-header:top-[10rem]  z-40 left-[5rem] max-mobile:left-[6rem] max-hauteurimage:left-[4rem]   text-black/40 max-mobile:text-center  paragraphe-animation2 ">Des milliers d'utilisateurs <br class="max-mobile:hidden"> nous ont déjà rejoint</h1>
+          <div class="relative grid grid-cols-1  place-items-center justify-center header:top-[20rem] max-header:top-[10rem] group-animation z-40 left-[5rem] max-mobile:left-[6rem] max-hauteurimage:left-[4rem] ">
+            
+            <div class="counter flex justify-center-safe place-items-center  gap-10 text-blue-500 relative top-8  ">
+                 <!-- groupe1 -->
+                 <div class="flex justify-center place-items-center space-x-1 max-hauteurimage:right-[1rem] relative ">
+                    <span class="text-[25px] font-bold">+</span>
+                    <span class="num text-[35px]">367</span>
+                    <span class="text-[35px]">k</span>
+                  </div>
+                <!-- groupe2 -->
+                <div class="flex justify-center place-items-center space-x-1  max-hauteurimage:right-[0rem] relative   ">
+                  <span class="text-[25px] font-bold">+</span>
+                  <span class="num text-[35px]">339</span>
+                  <span class="text-[35px]">k</span>
+                </div>
+              
+                <!-- Groupe 3 -->
+                <div class="flex justify-center place-items-center space-x-1  max-hauteurimage:absolute max-hauteurimage:top-[10rem] max-hauteurimage:right-[3.8rem] ">
+                  <span class="text-[25px] font-bold max-hauteurimage:flex-wrap">+</span>
+                  <span class="num text-[35px] max-hauteurimage:flex-wrap">278</span>
+                  <span class="text-[35px] max-hauteurimage:flex-wrap">k</span>
+                </div>
+              </div>
+              <!-- mes trois paragraphes -->
+              <div class=" flex justify-center-safe place-items-center  gap-x-13 text-blue-500 relative top-9  max-hauteurimage:gap-x-2 max-space:gap-x-0.5">
+                  <div class="flex justify-center place-items-center space-x-1  ">
+                    <p class=" text-[0.9rem]   ">Game Factory</p>
+                  </div>
+                  <div class="flex justify-center place-items-center space-x-1 max-hauteurimage:left-[5rem] relative ">
+                    <p class=" text-[0.9rem]  ">Health First</p>
+                  </div>
+                  <div class="flex justify-center place-items-center max-hauteurimage:top-[10rem] relative max-hauteurimage:left-[-3.60rem]  ">
+                    <p class="text-[0.9rem] ">Quick Search</p>
+                  </div>
+                </div>
+                  <p class=" max-header:w-[450px] max-mobile:text-center relative left-[2.2rem] text-[0.88rem] top-14 font-semibold text-black/60  flex justify-center items-center max-mobile:w-[50vw]   max-mobile:left-0 max-hauteurimage:top-52">Découvrez Game Factory, notre plateforme de jeux 
+                    numériques qui <br class="max-header:hidden"> contient des centaines de jeux mobiles  auxquels 
+                    jouent directement les <br class="max-header:hidden">  utilisateurs en streaming
+                  </p>
+                              <!-- mes bouttons  -->
+                  <div class=" flex justify-center items-center relative top-19 gap-x-6 max-hauteurimage:top-60  ">
+                    <div class="  relative group  rounded-full bg-gradient-to-bl from-white via-gray-300/40 to-gray-200 caroussel1:h-12 max-caroussel1:h-8.5 w-[150px] flex justify-center items-center gap-0.5 max-caroussel1:w-[95px] cursor-pointer max-caroussel1:left-[20px]   ">
+                      <span class="absolute h-0 w-0 rounded-full bg-white transition-all   duration-500 group-hover:h-12 group-hover:w-[150px] max-caroussel1:group-hover:w-[95px] group-hover:max-caroussel1:h-8.5   z-10"></span>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="w-[1rem] h-[1rem] z-10 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#5dade2"  d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80L0 432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg>
+                      <a href="#" class="text-blue-400 text-[0.9rem] font-semibold z-10 max-header:text-[0.8rem] max-caroussel1:text-[0.6rem]">REGARDER</a>
+                    </div>
+        
+                    <div class=" relative group  rounded-full bg-gradient-to-bl from-gray-500 via-cyan-700 to-blue-500 caroussel1:h-12 w-[160px] max-caroussel1:h-8.5 flex justify-center items-center max-caroussel1:w-[100px]  cursor-pointer ">
+                      <span class="absolute h-0 w-0 rounded-full bg-blue-500 transition-all  duration-500 caroussel1:group-hover:h-12 group-hover:w-[160px] max-caroussel1:group-hover:w-[100px] group-hover:max-caroussel1:h-8.5  z-10"></span>
+                      <a href="#" class="text-white text-[0.9rem] font-semibold z-10 max-header:text-[0.8rem] max-caroussel1:text-[0.6rem]">EN SAVOIR PLUS</a>
+                    </div>
+                  </div>
+          </div>
+        </div>  
+        <!-- mon image -->
+       <div class="w-[100%]"><img src="./assets/images/solution_b2c_bg.png" alt="" class="bg-center object-cover   header:h-[150vh]  max-header:h-[1000px]  z-20  "></div>
+    </div>
+  
+    <!-- <p>Lorem ipsum dolor sit amet.</p> -->
+  </section>
+                  <!-- section ou  il y'a mes iframes  -->
+   <section class="h-[1000px] max-header:h-[1200px] bg-white relative max-iframe2:h-[1800px] top-[93.20rem]">
+        <h2  class="absolute text-center w-full text-[2rem] text-black/85 font-semibold top-[6rem] iframe:top-[12rem] max-header:top-[23rem]  max-iframe2:text-[1.6rem] max-iframe4:text-[1.5rem]  paragraphe-animation3" >Suivez nos activités sur les <br class="iframe4:hidden"> résaux  sociaux</h2>
+        <div class="flex  justify-center-safe items-center gap-x-[5rem]  iframe-div relative top-[14rem] iframe:top-[20rem] max-header:top-[28rem]  max-iframe2:flex-wrap">
+          <div class="">
+            <iframe class="iframe1"
+                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fnexahcmr%2F&tabs=timeline&width=500&height=700&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
+                width="500vw" height="600vh"  style="border:none;overflow:hidden" scrolling="no" frameborder="0"
+                allowfullscreen="true"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+              </iframe>
+              <!-- width="500" height="600" -->
+          </div>
+
+          <div class="">
+            <iframe class="iframe2" src="https://www.linkedin.com/embed/feed/update/urn:li:share:6803248714807816192"
+                    allowfullscreen="" title="Post intégré" width="500vw" height="600vh"  
+                    frameborder="0">
+            </iframe>
+            <!--  width="504" height="600" -->
+          </div> 
+
+        </div>
+  </section>  
+      <!-- section en dessous de mon iframe -->
+  <section class="bg-[#ecf0f1] max-hauteurimages3:h-[900px] hauteurimages3:h-[1000px]   relative top-[95rem] h-[500px]">
+    <h1 class="absolute text-center w-full text-[2rem] text-black/85 font-semibold top-[4rem]">Nos partenaires nous font confiance</h1>
+      <div class="test">
+      <section class="splide absolute top-[15rem]  m-auto " aria-labelledby="carousel-heading">
+            <!-- <h2 id="carousel-heading">Exemple HTML de base de Splide</h2> -->
+
+
+            <div class="splide__track cursor-pointer">
+              <ul class="splide__list">
+                <li class="splide__slide contrast-60 hover:contrast-125 transition duration-300"><img alt="partner-mtn" src="./assets/images/mtn.png"></li>
+                <li class="splide__slide contrast-60 hover:contrast-125 transition duration-300"><img  alt="partner-nexttel" src="./assets/images/nexttel.png"></li>
+                <li class="splide__slide contrast-60 hover:contrast-125 transition duration-300"><img  alt="partner-orange" src="./assets/images/orange.png"></li>
+                <li class="splide__slide contrast-60 hover:contrast-125 transition duration-300"><img  alt="partner-sunu" src="./assets/images/sunu.png"></li>
+                <li class="splide__slide contrast-60 hover:contrast-125 transition duration-300"><img  alt="partner-uba" src="./assets/images/uba.png"></li>
+                <li class="splide__slide contrast-60 hover:contrast-125 transition duration-300"><img  alt="partner-wazieats"  src="./assets/images/wazieats.jpeg" class="w-[28vw]"></li>
+                <li class="splide__slide contrast-80 hover:contrast-125 transition duration-300"><img alt="partner-gozem"  src="./assets/images/gozem.jpeg" class="w-[26vw]"></li>
+              </ul>
+            </div>
+      </section>
+                <!-- MON CLIPATH AVANT MON FOOTER  -->
+      <!-- <div class="w-[80vw] absolute left-[7rem]  top-[25rem] h-[35vh] rounded-sm bg-gradient-to-bl from-gray-500 blur-sm via-cyan-700 to-blue-400">
+        
+      </div> -->
+      <!-- <div class="clipath rounded-sm bg-gradient-to-bl from-gray-500/30 blur-sm via-cyan-700/20 to-blue-400/20 absolute left-[7rem]  top-[25rem] w-[80vw] h-[35vh] "></div> -->
+      <div class="  flex justify-center items-center  relative hauteurimages3:top-[32rem] max-hauteurimages3:top-[28rem] ">
+        <img src="./assets/images/contact_us_parallax.png" alt="" class="clipath rounded-sm absolute    w-[80vw] h-[200px] object-cover bg-center">
+        <div class="clipath rounded-sm bg-gradient-to-r from-sky-400  to-gray-600/90  absolute    w-[80vw] h-[200px] object-cover bg-center">
+          <div class="flex justify-around relative top-[5rem] ">
+            <h2 class="text-white text-[1.9rem] font-semibold max-mobile2:absolute max-mobile2:bottom-[0.9rem]  max-mobile2:flex max-mobile2:justify-center max-mobile2:items-center max-caroussel1:text-[1.5rem]  max-iframe4:text-[1rem]">Besoin d'informations ?</h2>  
+            <a href="#" class="border  font-semibold text-white hover:text-black/50 transition-all duration-500  boutton-contact border-white rounded-sm w-[190px] h-[50px] flex justify-center items-center hover:bg-white max-mobile2:absolute max-mobile2:top-0  ">Contactez-nous</a>
+          </div>
+        </div>
+      </div>
+      </div>
+  </section>
+  <!-- section avant mon footer -->
+  <section class="bg-[#fff] h-[600px] max-head:h-[700px]  max-head:top-[84rem] relative top-[80rem] max-hauteurimages3:top-[1220px]  mobile2:max-mobile3:top-[88rem] tablette:max-tablette2:top-[80rem] ">
+    <div class="head:grid head:grid-cols-4 head:justify-self-center-safe head:gap-x-[120px] max-tablette:gap-[50px] max-header:grid   max-header:grid-cols-2 max-header:justify-self-center-safe max-header:gap-x-[130px] max-iframe3:gap-x-[80px] max-iframe4:gap-x-[20px] ">
+      <div class="py-10">
+        <span>
+          <img src="./assets/images/Nexah_dark_logo_2023.png" alt="Nexah_dark" class="w-[110px] ">
+        </span>
+        <div class="py-6 grid grid-cols-1 text-black/50 gap-1 text-[0.9rem] max-iframe5:text-[0.7rem]">
+          <p>M20, Rue Block M, Makepe</p>
+          <p>P.B : 3000 Douala-Cameroon</p>
+        </div>
+        <div class="flex gap-2  ">
+          <div class="group">
+            <div class="rounded-full border size-[2.5rem] flex justify-center items-center border-blue-500 bg-white cursor-pointer group-hover:bg-cyan-700  ">
+                 <a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" class="h-[0.8rem] fill-blue-500 group-hover:fill-white"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a>
+             </div>
+          </div>
+            <div class="group">
+              <div class="rounded-full border size-[2.5rem] flex justify-center items-center border-blue-500  cursor-pointer  group-hover:bg-cyan-700  ">
+                  <a href="" class=" "><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="h-[0.9rem] fill-blue-500 group-hover:fill-white "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8a53.8 53.8 0 0 1 107.6 0c0 29.7-24.1 54.3-53.8 54.3zM447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/></svg></a>
+              </div>
+            </div>
+        </div>
+      </div>
+      
+      <div class="py-10 ">
+        <a href="#" class=" text-black/55  text-[1.1rem] hover:text-blue-400 transition-all  duration-300 underline underline-offset-13 decoration-blue-400 decoration-2">Solutions</a>
+        <div class="grid grid-cols-1 py-8 gap-1  text-black/50 text-[0.9rem] max-iframe5:text-[0.7rem]">
+          <a href="#" class="hover:text-blue-400 transition-all duration-300">Solutions Entreprise</a>
+          <a href="#" class="hover:text-blue-400 transition-all duration-300">Solutions Grand Public</a>
+        </div>
+      </div>
+
+      <div class="py-10 ">
+         <a href="#" class="  text-black/55  text-[1.1rem] hover:text-blue-400 transition-all  duration-300 underline underline-offset-13 decoration-blue-400 decoration-2">Entreprise</a>
+        <div class="grid grid-cols-1 py-8 gap-1  text-black/50 text-[0.9rem] max-iframe5:text-[0.7rem]" >
+          <a href="#" class="hover:text-blue-400 transition-all  duration-300 ">A propos de nous</a>
+          <a href="#" class="hover:text-blue-400 transition-all  duration-300 ">FAQ</a>
+          <a href="#" class="hover:text-blue-400 transition-all  duration-300 ">Contactez-nous</a>
+          <a href="#" class="hover:text-blue-400 transition-all  duration-300 ">Confidentialité</a>
+        </div>
+      </div>
+
+      <div class=" py-10">
+         <a href="#" class=" text-black/55  text-[1.1rem] hover:text-blue-400 transition-all  duration-300 underline underline-offset-13 decoration-blue-400 decoration-2">Contact</a>
+         <div class="py-7">
+         <ul class=" group text-black/50 text-[0.9rem] py-1 max-iframe5:text-[0.7rem]">
+            <li><a href="#" class=" flex flex-row gap-1.5 group-hover:text-blue-400"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class=" size-[1rem] max-iframe5:size-[0.8rem] fill-black/30 group-hover:fill-blue-400 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path  d="M575.8 255.5c0 18-15 32.1-32 32.1l-32 0 .7 160.2c0 2.7-.2 5.4-.5 8.1l0 16.2c0 22.1-17.9 40-40 40l-16 0c-1.1 0-2.2 0-3.3-.1c-1.4 .1-2.8 .1-4.2 .1L416 512l-24 0c-22.1 0-40-17.9-40-40l0-24 0-64c0-17.7-14.3-32-32-32l-64 0c-17.7 0-32 14.3-32 32l0 64 0 24c0 22.1-17.9 40-40 40l-24 0-31.9 0c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2l-16 0c-22.1 0-40-17.9-40-40l0-112c0-.9 0-1.9 .1-2.8l0-69.7-32 0c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L564.8 231.5c8 7 12 15 11 24z"/></svg>Nexah Sarl</a></li>
+          </ul>
+          <ul class=" group text-black/50 text-[0.9rem] py-1 max-iframe5:text-[0.7rem]">
+            <li><a href="#" class=" flex flex-row gap-1.5 group-hover:text-blue-400"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class=" size-[1rem] max-iframe5:size-[0.8rem] fill-black/30 group-hover:fill-blue-400 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(+237) 694 00 33 33</a></li>
+          </ul>
+          <ul class=" group text-black/50 text-[0.9rem] py-1 max-iframe5:text-[0.7rem]">
+            <li><a href="#" class=" flex flex-row gap-1.5 group-hover:text-blue-400"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class=" size-[1rem] max-iframe5:size-[0.8rem] fill-black/30 group-hover:fill-blue-400 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(+237) 653 88 99 00</a></li>
+          </ul>
+          <ul class=" group text-black/50 text-[0.9rem] py-1 max-iframe5:text-[0.7rem]">
+            <li><a href="#" class=" flex flex-row gap-1.5 group-hover:text-blue-400"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class=" size-[1rem] max-iframe5:size-[0.8rem] fill-black/30 group-hover:fill-blue-400 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>(+237) 692 86 71 30</a></li>
+          </ul> 
+          <ul class=" group text-black/50 text-[0.88rem] max-iframe5:text-[0.7rem]">
+            <li><a href="#" class=" flex flex-row gap-1.5 group-hover:text-blue-400"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class=" size-[1.1rem] max-iframe5:size-[0.9rem] fill-black/30 group-hover:fill-blue-400 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>support@nexah.net</a></li>
+          </ul> 
+          </div> 
+      </div>
+
+    </div>
+      <!-- scrool up bouton start -->
+       <div class="group">
+          <div class="btn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="w-[13px] svg-icon  fill-white font-extrabold  group-hover:fill-blue-500 "><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M233.4 105.4c12.5-12.5 32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L256 173.3 86.6 342.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l192-192z"/></svg>
+          </div>
+        </div>
+         <!-- scrool up bouton end -->
+    <div class="bg-black/95 h-[100px] max-header:absolute max-header:top-[37.5rem] head:top-[13rem] left-0  head:relative w-full  "><p class="grid grid-flow-col justify-items-center-safe relative top-[2rem] text-gray-200/40">Copyright 2021 Nexah ®</p></div>
+  </section>
+   </section>
+  <!-- <footer class="relative h-[60px] bg-black/50 top-[90rem]"><p class="w-full absolute ">Copyright 2021 Nexah ®</p></footer> -->
+
+      <!-- appel de mes librairies --> 
+       
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="./assets/js/style.js"></script>
+
+    <script>
+      document.addEventListener( 'DOMContentLoaded', function() {
+        var splide = new Splide( '.splide',{
+          perPage:5,
+          gap:'10rem',
+          pagination:false,
+          type:'loop',
+          autoplay:true,
+          padding:'1rem',
+          arrows:false,
+           width:'80vw',
+         
+         breakpoints:{
+          1200:{
+            perPage:4,
+          },
+          990:{
+            perPage:3,
+            gap:'4rem',
+          },
+          770:{
+            perPage:2,
+            gap:'2rem',
+          },
+         }
+         
+        } );
+        splide.mount();
+      } );
+    </script>
+   
+</body>
+</html>
+

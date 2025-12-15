@@ -1,0 +1,1275 @@
+/* *{
+    border: 1px solid red;
+} */
+ body{
+   overflow-x: hidden;
+}
+
+
+/* ul { list-style: none; margin: 0; padding: 0; }
+    a { text-decoration: none; color: black; } */
+
+
+
+    body{
+        overflow-y: scroll;
+    }
+
+    #menu-wrapper {
+      overflow: hidden;
+      cursor: pointer;      
+    }
+
+    #hamburger-menu {
+      position: relative;
+      width: 25px;
+      height: 15px;
+      margin: 15px;
+      left: -5rem;
+    
+       bottom: 2rem; 
+      
+    }
+
+    #hamburger-menu span {
+      display: block;
+      position: absolute;
+      height: 2px;
+      width: 100%;
+      background-color: white;
+      border-radius: 10px;
+      transition: 0.4s ease-in-out;
+      
+    }
+
+    #hamburger-menu span:nth-child(1) { top: 0; }
+    #hamburger-menu span:nth-child(2) { top: 9px; }
+    #hamburger-menu span:nth-child(3) { top: 18px; }
+
+    #hamburger-menu.open span:nth-child(1) {
+      transform: rotate(135deg);
+      top: 9px;
+      background-color: blue;
+    }
+
+    #hamburger-menu.open span:nth-child(2) {
+      opacity: 0;
+      
+    }
+
+    #hamburger-menu.open span:nth-child(3) {
+      transform: rotate(-135deg);
+      top: 9px;
+      background-color: blue;
+    }
+
+     .menu-list {
+      height: 0;
+      overflow: hidden;
+      position: absolute;
+      width: 80%;
+      /* max-width: 70vw; */
+      background: white;
+      
+      /* left: -100%; */
+      /* top: -100%; */
+      left: 5rem;
+      transition: height  0.4s ease-in-out;
+      box-shadow: rgba(100,100,100,0.2) 6px 2px 10px;
+      z-index: 999;
+    }
+
+   
+
+    .menu-list.active {
+      /* left: 0; */
+      /* top: 60px; */
+      left: 5rem;
+      height: calc-size(auto, size); /* ajustable selon le contenu */
+     
+    }
+
+    .accordion-toggle {
+      padding: 20px;
+      /* text-transform: uppercase; */
+      border-top: 1px solid #dbdcd2;
+      position: relative;
+      cursor: pointer;
+      font-size: 0.89rem;
+    
+     
+    }
+
+    .accordion-toggle span {
+      position: absolute;
+      right: 10px;
+      font-size: 15px;
+      font-weight: bolder;
+      top: calc(50% - 16px);
+       transition: transform 0.3s ease; 
+    }
+
+    .menu-submenu {
+      /* display: none; */
+      /* padding: 0 20px 20px; */
+      border-top: 1px solid #dbdcd2;
+    }
+
+    .accordion-content{
+      height: 0;
+      overflow: hidden;
+      transition: height 500ms linear; 
+}
+
+    .accordion-content.open {
+      /* display: block; */
+      height: calc-size(auto, size);
+      
+      
+    }
+
+    @media only screen and (max-width: 600px) {
+      .menu-list{
+        left: 3rem;
+      }
+      .menu-list.active{
+        left: 3rem;
+      }
+      #hamburger-menu{
+        left: -2rem;
+      }
+
+      .buttondown{
+        right: 4rem;
+      }
+    }
+
+    #navbar {
+      
+      position: fixed; /* Make it stick/fixed */
+      top: 0px; /* Hide the navbar 50 px outside of the top view */
+      width: 100%; /* Full width */
+      transition: top 0.3s; /* Transition effect when sliding down (and up) */
+    }
+
+    .navbar-scrolled {
+      background-color: white !important;
+    }
+  
+    .navbar-scrolled a,
+    .navbar-scrolled button {
+      color: gray !important;
+    }
+  
+    .navbar-scrolled svg path {
+      /* fill: gray !important; */
+      
+    }
+
+
+    /* disposition de mes 03 cards en dessous de mon carrousel */
+
+    #card1{
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      position: relative;
+      width: 22rem;
+      height: 28rem;
+      /* animation: myAnim 0.70s ease 0s 1 normal forwards; */
+      opacity: 0;
+      /* animation-timeline: view(inline);
+      animation-range: entry 0% entry 100%; */
+      /* animation-timeline: view();
+      animation-range-start: cover 0%;
+      animation-range-end: contain 50%; */
+    }
+
+    #card2{
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      position: relative;
+      width: 22rem;
+      height: 26.46rem;
+      /* animation: myAnim2 1s ease 0s 1 normal forwards; */
+      opacity: 0;
+      /* animation-timeline: view();
+      animation-range-start: cover 0%;
+      animation-range-end: contain 50%; */
+    }
+
+    #card3{
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      position: relative;
+      width: 22rem;
+      height: 28rem;
+      /* animation: myAnim3 1.2s ease-out 0s 1 normal forwards; */
+      opacity: 0;
+      /* animation-timeline: view();
+      animation-range-start: cover 0%;
+      animation-range-end: contain 50%; */
+    }
+
+    .card1-visible{
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      position: relative;
+      width: 22rem;
+      height: 28rem;
+      animation: myAnim 0.70s ease 0s 1 normal forwards;
+      opacity: 1;
+      /* animation-timeline: view(inline);
+      animation-range: entry 0% entry 100%; */
+      /* animation-timeline: view();
+      animation-range-start: cover 0%;
+      animation-range-end: contain 50%; */
+    }
+
+    @media only screen and (max-width: 1197px){
+      #card1{
+        width: 18rem;
+        height: 30rem;
+      }
+      #card2{
+        position: relative;
+        width: 18rem;
+        height: 29rem;
+        bottom: 0.5rem;
+        
+      }
+
+      .paragraphe-card2{
+        top:13rem
+      }
+
+      #card3{
+        width: 18rem;
+        height: 30rem;
+      }
+    }
+
+    @media only screen and (max-width: 992px){
+      .wrapper-card{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+       place-items: center;
+        /* justify-content: safe center; */
+        
+      }
+
+      #card1{
+        width: 45rem;
+        height: 20rem;
+      }
+
+      #card2{
+        width: 45rem;
+        height: 20rem;
+        bottom: 0px;
+        
+      }
+
+      #card3{
+        width: 45rem;
+        height: 20rem;
+      }
+
+    }
+
+    @media only screen and (max-width: 768px){
+      #card1{
+        width: 35rem;
+        height: 20rem;
+      }
+
+      #card2{
+        width: 35rem;
+        height: 20rem;
+        bottom: 0px;
+        
+      }
+
+      #card3{
+        width: 35rem;
+        height: 20rem;
+      }
+
+    }
+
+
+    @media only screen and (max-width: 617px){
+      #card1{
+        width: 30rem;
+        height: 20rem;
+      }
+
+      #card2{
+        width: 30rem;
+        height: 20rem;
+        bottom: 0px;
+        
+      }
+
+      #card3{
+        width: 30rem;
+        height: 20rem;
+      }
+
+    }
+
+
+
+
+    @media only screen and (max-width: 515px){
+      #card1{
+        width: 25rem;
+        height: 20rem;
+      }
+
+      #card2{
+        width: 25rem;
+        height: 20rem;
+        bottom: 0px;
+        
+      }
+
+      #card3{
+        width: 25rem;
+        height: 20rem;
+      }
+
+      .p-card{
+        font-size: 0.8rem;
+      }
+
+    }
+
+
+    @media only screen and (max-width: 440px){
+      #card1{
+        width: 20rem;
+        height: 20rem;
+      }
+
+      #card2{
+        width: 20rem;
+        height: 20rem;
+        bottom: 0px;
+        
+      }
+
+      #card3{
+        width: 20rem;
+        height: 20rem;
+      }
+
+      .p-card{
+        font-size: 0.8rem;
+      }
+
+    }
+
+
+
+    @media only screen and (max-width: 350px){
+      #card1{
+        width: 17rem;
+        height: 20rem;
+        
+      }
+
+      #card2{
+        width: 17rem;
+        height: 20rem;
+        bottom: 0px;
+        
+      }
+
+      #card3{
+        width: 17rem;
+        height: 20rem;
+      }
+
+      .p-card{
+        font-size: 0.72rem;
+      }
+
+    }
+
+    .card2-visible{
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      position: relative;
+      width: 22rem;
+      height: 26.46rem;
+      animation: myAnim2 1.1s ease 0s 1 normal forwards;
+      opacity: 1;
+      /* animation-timeline: view();
+      animation-range-start: cover 0%;
+      animation-range-end: contain 50%; */
+    }
+
+    .card3-visible{
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      position: relative;
+      width: 22rem;
+      height: 28rem;
+      animation: myAnim3 1.3s ease-out 0s 1 normal forwards;
+      opacity: 1;
+      /* animation-timeline: view();
+      animation-range-start: cover 0%;
+      animation-range-end: contain 50%; */
+    }
+
+    #wrapper-svg svg{
+      width: 3rem;
+      height: 3rem;  
+      transform: rotate(-45deg);
+      /* transition: transform 0.5s ease; */
+      transition: none;
+      transform-origin: center;
+    }
+   
+
+   #wrapper-svg:hover svg  {
+      transform: rotate(0deg);
+      transition: transform 0.45s ;
+      /* fill:  currentColor;   */
+      fill: white;
+    }
+
+    #wrapper-svg:hover path{
+      fill: white;
+    }
+
+    #wrapper-svg{
+     
+      
+     margin: 2rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: none;
+      border-radius: 20%;
+      width: 5rem;
+      height: 5rem; 
+      background-color: rgba(208, 211, 212, 0.5);
+      animation-name: rotation;
+      transform: rotate(45deg);
+      transform-origin: center;
+      &:hover{
+          transition: transform 300ms ease-out;
+          transform: rotate(0deg) ;
+          background-color: #5dade2;
+          
+      }
+  }
+
+  @keyframes myAnim {
+    0% {
+      opacity: 0;
+      transform: translateY(250px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes myAnim2 {
+    0% {
+      opacity: 0;
+      transform: translateY(250px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes myAnim3 {
+    0% {
+      opacity: 0;
+      transform: translateY(250px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .liste-1 .li-liste-1::before{
+    content: "";
+    border: 2px solid #d0d3d4;
+    border-radius: 30%;
+    background-color: #3498db ;
+    transform: rotate(45deg);
+    display: inline-block;
+    vertical-align: middle;
+    width: 10px;
+    height: 10px;
+    margin: 10px; 
+    padding: 4px;
+   
+    
+    
+  }
+
+
+  .image-animation{
+    animation: image 5000ms infinite ease-in-out;
+  }
+ 
+  @keyframes image{
+    0%,100%{
+      transform: translateY(0px);
+    }
+
+    50%{
+      transform: translateY(-5%);
+    }
+  }
+
+ /* .li-liste-2:hover{
+   
+    transform: scale(1.025, 1.02);
+    transition: transform 100ms;
+  } */
+
+
+  .paragraphe-animation{
+    /* animation : paragraphe 2s ease 0s  1 normal forwards; */
+    opacity: 0;
+  }
+
+  .paragraphe-animation-visible{
+    animation : paragraphe 2s ease 0s  1 normal forwards;
+    opacity: 1;
+  }
+ 
+  @keyframes paragraphe {
+    0% {
+      opacity: 0;
+      transform: translateY(-100px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+ 
+
+
+.li1-animation,
+.li2-animation,
+.li3-animation,
+.li4-animation {
+  opacity: 0;
+  transform: translateX(140px);
+     
+}
+
+
+
+
+  .li1-animation-visible{
+    animation: myAnimli1 500ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli1 {
+    0% {
+      opacity: 0;
+      transform: translateX(140px);
+     
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+
+  .li2-animation-visible{
+    animation: myAnimli2 600ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli2 {
+    0% {
+      opacity: 0;
+      transform: translateX(140px);
+      
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .li3-animation-visible{
+    animation: myAnimli3 700ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli3 {
+    0% {
+      opacity: 0;
+      transform: translateX(140px);
+      
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+
+  .li4-animation-visible{
+    animation: myAnimli4 800ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli4 {
+    0% {
+      opacity: 0;
+      transform: translateX(140px);
+     
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+
+  @media only screen and (max-width: 556px){
+    
+  .li1-animation-visible{
+    animation: myAnimli1 500ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli1 {
+    0%,50% {
+      opacity: 0;
+      transform: translateX(100px);
+     
+    }
+
+    75% {
+      opacity: 0;
+      transform: translateX(40px);
+     
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+
+  .li2-animation-visible{
+    animation: myAnimli2 600ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli2 {
+    0%,50% {
+      opacity: 0;
+      transform: translateX(100px);
+      
+    }
+    75% {
+      opacity: 0;
+      transform: translateX(40px);
+     
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .li3-animation-visible{
+    animation: myAnimli3 700ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli3 {
+    0%,50% {
+      opacity: 0;
+      transform: translateX(100px);
+      
+    }
+    75% {
+      opacity: 0;
+      transform: translateX(40px);
+     
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+
+  .li4-animation-visible{
+    animation: myAnimli4 800ms linear 0s 1 normal forwards;
+    opacity: 1;
+  }
+
+  @keyframes myAnimli4 {
+    0%,50% {
+      opacity: 0;
+      transform: translateX(100px);
+     
+    }
+    75% {
+      opacity: 0;
+      transform: translateX(40px);
+     
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  }
+
+
+  @media only screen and (max-width: 440px){
+    
+    .li1-animation-visible{
+      animation: myAnimli1 600ms linear 0s 1 normal forwards;
+      opacity: 1;
+    }
+  
+    @keyframes myAnimli1 {
+      0% {
+        opacity: 0;
+        transform: translateX(24px);
+       
+      }
+  
+      
+    
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+  
+  
+    .li2-animation-visible{
+      animation: myAnimli2 600ms linear 0s 1 normal forwards;
+      opacity: 1;
+    }
+  
+    @keyframes myAnimli2 {
+      0% {
+        opacity: 0;
+        transform: translateX(24px);
+        
+      }
+     
+    
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+  
+    .li3-animation-visible{
+      animation: myAnimli3 700ms linear 0s 1 normal forwards;
+      opacity: 1;
+    }
+  
+    @keyframes myAnimli3 {
+      0% {
+        opacity: 0;
+        transform: translateX(24px);
+        
+      }
+     
+    
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+  
+  
+    .li4-animation-visible{
+      animation: myAnimli4 800ms linear 0s 1 normal forwards;
+      opacity: 1;
+    }
+  
+    @keyframes myAnimli4 {
+      0% {
+        opacity: 0;
+        transform: translateX(24px);
+       
+      }
+     
+    
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+  
+    }
+  
+
+    @media only screen and (max-width: 375px){
+    
+      .li1-animation-visible{
+        animation: myAnimli1 500ms linear 0s 1 normal forwards;
+        opacity: 1;
+      }
+    
+      @keyframes myAnimli1 {
+        0% {
+          opacity: 0;
+          transform: translateX(15px);
+         
+        }
+    
+        
+      
+        100% {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+    
+    
+      .li2-animation-visible{
+        animation: myAnimli2 600ms linear 0s 1 normal forwards;
+        opacity: 1;
+      }
+    
+      @keyframes myAnimli2 {
+        0% {
+          opacity: 0;
+          transform: translateX(15px);
+          
+        }
+       
+      
+        100% {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+    
+      .li3-animation-visible{
+        animation: myAnimli3 700ms linear 0s 1 normal forwards;
+        opacity: 1;
+      }
+    
+      @keyframes myAnimli3 {
+        0% {
+          opacity: 0;
+          transform: translateX(15px);
+          
+        }
+       
+      
+        100% {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+    
+    
+      .li4-animation-visible{
+        animation: myAnimli4 800ms linear 0s 1 normal forwards;
+        opacity: 1;
+      }
+    
+      @keyframes myAnimli4 {
+        0% {
+          opacity: 0;
+          transform: translateX(15px);
+         
+        }
+       
+      
+        100% {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+    
+      }
+    
+  
+
+.boutom-animation{
+  opacity: 0;
+}
+
+.boutom-animation-visible{
+  animation: myAnim-boutton 2s ease 0s 1 normal forwards;
+  opacity: 1;
+
+}
+
+
+  @keyframes myAnim-boutton {
+    0% {
+      opacity: 0;
+      transform: translateY(100px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* animation de mon paragraphe */
+  .paragraphe-animation2{
+    /* animation : paragraphe 2s ease 0s  1 normal forwards; */
+    opacity: 0;
+  }
+
+  .paragraphe-animation-visible2{
+    animation : paragraphe2 2s ease 0s  1 normal forwards;
+    opacity: 1;
+  }
+ 
+  @keyframes paragraphe2  {
+    0% {
+      opacity: 0;
+      transform: translateY(-100px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .group-animation{
+    opacity: 0;
+  }
+
+
+  .group-animation-visible{
+    animation: myAnim-group 2s ease 0s 1 normal forwards;
+    opacity: 1;
+  
+  }
+ 
+  
+ 
+  
+  
+    @keyframes myAnim-group {
+      0% {
+        opacity: 0;
+        transform: translateY(100px);
+      }
+    
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+
+    @media only screen and (max-width:1130px ){
+
+      .iframe-div{
+        gap: 1rem;
+      }
+      .iframe1{
+        height: 600px;
+        width: 400px;
+      
+      }
+
+       .iframe2{
+        height: 600px;
+        width: 400px;
+      } 
+    }
+
+
+
+    @media only screen and (max-width:840px){
+      .iframe1{
+        height: 600px;
+        width: 480px;
+      
+      }
+
+       .iframe2{
+        height: 600px;
+        width: 480px;
+      } 
+    }
+
+    @media only screen and (max-width:528px){
+      .iframe1{
+        height: 600px;
+        width: 400px;
+      
+      }
+
+       .iframe2{
+        height: 600px;
+        width: 400px;
+      } 
+    }
+
+    @media only screen and (max-width:425px){
+      .iframe1{
+        height: 600px;
+        width: 360px;
+      
+      }
+
+       .iframe2{
+        height: 600px;
+        width: 360px;
+      } 
+    }
+
+
+    @media only screen and (max-width:390px){
+      .iframe1{
+        height: 600px;
+        width: 320px;
+      
+      }
+
+       .iframe2{
+        height: 600px;
+        width: 320px;
+      } 
+    }
+
+
+    
+    @media only screen and (max-width:344px){
+      .iframe1{
+        height: 600px;
+        width: 270px;
+      
+      }
+
+       .iframe2{
+        height: 600px;
+        width: 270px;
+      } 
+    }
+    
+ /* animation des iframes */
+
+.iframe1,.iframe2{
+  opacity: 0;
+}
+
+
+.iframe1-visible{
+  animation: myAnimIframe1 1.5s ease 0s 1 normal forwards;
+  position: relative;
+}
+ @keyframes myAnimIframe1 {
+	0% {
+		opacity: 0;
+		transform: translateX(-450px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+.iframe2-visible{
+  animation: myAnimIframe2 1.5s ease 0s 1 normal forwards;
+  position: relative;
+  
+ 
+
+}
+
+@keyframes myAnimIframe2 {
+	0% {
+   
+		opacity: 0;
+		transform: translateX(20%);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+
+
+ /* animation de mon paragraphe ou il mes iframes */
+  .paragraphe-animation3{
+    /* animation : paragraphe 2s ease 0s  1 normal forwards; */
+    opacity: 0;
+  }
+
+  .paragraphe-animation-visible3{
+    animation : paragraphe3 2s ease 0s  1 normal forwards;
+    opacity: 1;
+  }
+ 
+  @keyframes paragraphe3  {
+    0% {
+      opacity: 0;
+      transform: translateY(-100px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* .im111{
+    &:hover{
+      background-color: #3498db;
+    }
+  } */
+
+  .clipath{
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 100% 100%, 100% 100%, 0% 100%, 0% 75%);
+    opacity: 0.855;
+ 
+  }
+
+ 
+/* keyframe pour mon carroussel et l'image avant mon footer */
+
+
+.test{
+  opacity: 0;
+}
+.test-visible{
+  animation: myAnimFooterCaroussel 1.5s ease 0s 1 normal forwards;
+  opacity: 1;
+}
+
+@keyframes myAnimFooterCaroussel {
+	0% {
+		opacity: 0;
+		transform: translateY(250px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+  /* loader */
+  
+#loader{
+    border-radius: 50%;
+    border: 4px solid #f3f3f3;
+    width: 80px;
+    height: 80px;
+    animation: spin 2s linear infinite;
+    border-top: 4px solid #3498db;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    z-index: 50;
+    margin: -76px 0 0 -76px;
+
+}
+@keyframes spin {
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+      transform:rotate(360deg);  
+    }
+}
+
+#myDiv {
+  display: none;
+  /* text-align: center; */
+}
+
+/* scrool up boutton */
+
+
+
+.btn-scrool{
+    
+    z-index: 100;
+    height: 35px;
+    width: 35px;
+     /* width: 25px;
+    height: 25px; */
+    border-radius: 50%;
+    border: 1px solid rgb(6, 94, 194);
+    background: rgb(6, 94, 194);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    cursor: pointer;
+    &:hover{
+        background-color: white;
+        
+    }
+    
+}
+
+/* 
+ .btn{
+ 
+  z-index: 100;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 1px solid rgb(6, 94, 194);
+    background: rgb(6, 94, 194);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    cursor: pointer;
+     &:hover{
+        background-color: white;
+        
+    }
+}  */
